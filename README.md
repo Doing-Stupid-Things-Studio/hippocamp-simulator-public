@@ -15,7 +15,7 @@ Un jeu de survie sous-marin multijoueur, fièrement développé par Doing Stupid
 
 ### Téléchargement
 
-Récupérez le dernier programme d'installation Windows sur la page **[Releases](https://github.com/Doing-Stupid-Things-Studio/hippocamp-simulator-public/releases)** de ce dépôt.
+Récupérez le dernier programme d'installation Windows `Hippocamp-Simulator-X.X.X-installer.exe` sur la page **[Releases](https://github.com/Doing-Stupid-Things-Studio/hippocamp-simulator-public/releases)** de ce dépôt.
 
 Il s'agit d'une version **alpha**. Attendez-vous à des bugs, un équilibrage douteux et des mondes qui pourraient ne pas survivre aux futures mises à jour.
 
@@ -53,7 +53,7 @@ Please note: the game is available only in french for now.
 
 ### Download
 
-Grab the latest Windows installer from the **[Releases](https://github.com/Doing-Stupid-Things-Studio/hippocamp-simulator-public/releases)** page of this repository.
+Grab the latest Windows installer  `Hippocamp-Simulator-X.X.X-installer.exe` from the **[Releases](https://github.com/Doing-Stupid-Things-Studio/hippocamp-simulator-public/releases)** page of this repository.
 
 This is an **alpha**. Expect bugs, questionable balancing, and worlds that may not survive future updates.
 
