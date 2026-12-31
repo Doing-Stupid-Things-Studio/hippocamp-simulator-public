@@ -13,7 +13,7 @@ A multiplayer underwater survival game, proudly made by Doing Stupid Things Stud
 
 ## Download
 
-Grab the latest Windows installer from the **Releases** page of this repository.
+Grab the latest Windows installer from the **[Releases](https://github.com/Doing-Stupid-Things-Studio/hippocamp-simulator-public/releases)** page of this repository.
 
 This is an **alpha**. Expect bugs, questionable balancing, and worlds that may not survive future updates.
 
