@@ -1,3 +1,31 @@
+## 0.6.5 Alpha
+
+Les journées prennent leur temps, et les boss que vous avez vaincus ont de la famille.
+
+### Nouveautés
+- **Tiroir :** un nouveau rangement de 40 cases, fabriqué à l'établi avec 12 bois et 4 coquilles. Il remplit toute une case d'étagère, s'aligne et s'empile aussi sans étagère, et compte pour le confort de la maison.
+- **Un raid par boss :** chaque boss vaincu amène son propre raid, avec ses créatures et son annonce. L'Hydre avait de la famille, et elle est au courant.
+
+### Améliorations
+- **Des jours de 48 minutes :** un jour durait 12 minutes, il en dure maintenant 48, dont 14 de nuit. L'horloge avance minute par minute. Vos mondes reprennent au même jour et à la même heure.
+- **Ce qui dure un jour de jeu suit le rythme :** le marchand reste plus longtemps au même endroit, mais les coffres des villages se regarnissent moins vite et leurs habitants sont plus rancuniers.
+- **Hameçons :** il en descend deux ou trois par nuit.
+- **Des raids plus justes :**
+  - Aucun raid avant votre premier boss vaincu, ni deux nuits de suite.
+  - Deux à quatre vagues selon votre avancée. Leur taille dépend des joueurs et des adultes de votre lignée présents.
+  - Une vague n'arrive qu'une fois la précédente vaincue, après 12 secondes de répit. L'écran indique combien d'assaillants il reste.
+  - Aucune autre créature hostile n'apparaît autour de la base pendant le raid, ni dans la minute qui suit.
+  - Si tout le monde quitte la base, le raid se disperse.
+- **Étagères :** une case peut maintenant avoir pour fond une fondation, un sol, un quart de sol ou deux poutres.
+
+### Corrections
+- L'animation du studio (splash screen), au lancement, ne saccade plus pendant que le jeu démarre.
+
+### Mise à jour
+- **Depuis la 0.6.1 ou une version plus récente :** le jeu vous proposera la mise à jour au lancement.
+- **Depuis la 0.6.0 :** téléchargez l'installeur ci-dessous, une dernière fois.
+- **À plusieurs :** prenez tous la même version.
+
 ## 0.6.4 Alpha
 
 Le mode photo devient un vrai studio, et votre carte graphique a un peu moins de travail.
