@@ -1,3 +1,25 @@
+## 0.7.0 Alpha
+
+L'alchimie arrive : cueillez, goûtez, mélangez, et priez pour que ce soit une potion.
+
+### Nouveautés
+- **Cueillette :** fleurs, mousses, étoiles de mer, champignons, soufre… 18 sortes de décor portent un ingrédient. Cueillez-le à la main avec E, il repousse en 2 à 4 jours de jeu. Casser le décor avec un outil reste définitif.
+- **Alchimie :** fabriquez une table d'alchimie et mélangez deux ou trois ingrédients. Il y en a 25, avec quatre effets chacun, inconnus au départ. Seuls comptent les effets que deux ingrédients ont en commun. Goûter un ingrédient révèle son premier effet, à vos risques et périls.
+- **Potions :** elles rendent de la vie, de l'endurance ou du Flux, ou renforcent pour quelques minutes votre force, votre défense, vos maximums ou votre résistance à un élément.
+- **Poisons :** enduisez-en votre arme, de mêlée ou arbalète, pour 5 coups réussis. Ils blessent, ralentissent ou affaiblissent. Certains n'agissent que sur les hippocampes ou sur les joueurs, et un coup sans effet n'est pas gaspillé.
+- **Carnet de recettes :** gardez jusqu'à 24 recettes et donnez à vos flacons le nom de votre choix. Le vrai nom reste écrit sur la fiche, pour éviter les drames.
+- **Compétence Alchimie :** une huitième compétence. Chaque niveau rend vos potions et vos poisons 5 % plus forts et plus longs.
+- **Nommer ses rangements :** coffres, armoires, tiroirs, tonneaux… Le bouton « Renommer » leur donne un nom, visible par tous les joueurs et repris dans le tri de la lignée.
+
+### Améliorations
+- **Pansements :** ils partagent maintenant avec les potions de soin une attente de 20 secondes entre deux utilisations.
+- **Raie :** un jeu de mots douteux a été remplacé par un autre jeu de mots douteux.
+
+### Mise à jour
+- **Depuis la 0.6.1 ou une version plus récente :** le jeu vous proposera la mise à jour au lancement.
+- **Depuis la 0.6.0 :** téléchargez l'installeur ci-dessous, une dernière fois.
+- **À plusieurs :** prenez tous la même version.
+
 ## 0.6.5 Alpha
 
 Les journées prennent leur temps, et les boss que vous avez vaincus ont de la famille.
