@@ -1,3 +1,26 @@
+## 0.6.4 Alpha
+
+Le mode photo devient un vrai studio, et votre carte graphique a un peu moins de travail.
+
+### Nouveautés
+- **Personnages en mode photo (F8) :** ajoutez autant d'hippocampes et de créatures que vous voulez, boss compris, ou votre propre double. Placez-les à la souris, puis réglez leur taille, leur pose, leur regard, leur humeur et leur tenue. Vous seul les voyez.
+- **Météo au choix en mode photo :** temps clair, tempête, marée rouge, nuit bioluminescente ou Ragnaorque, avec la force et l'éclair réglables.
+- **Fond vert :** ne gardez que les personnages, sur une image PNG transparente.
+- **Cacher les autres :** joueurs, créatures, familiers et marchands quittent la photo. Ils ne se vexeront pas.
+
+### Améliorations
+- **Motifs des matières :** les motifs de la pierre, des peaux et d'autres matières sont maintenant préparés à l'avance au lieu d'être recalculés à chaque image. C'est moins de calculs pour la carte graphique, contre un peu plus de mémoire. Les taches et les fissures ont pu changer de place. Pour revenir à l'ancien rendu, choisissez « Calculés » dans les paramètres, onglet Graphismes.
+- **Modèles allégés :** de nombreux modèles (créatures, hippocampes, meubles, décor) ont été débarrassés de leurs points et triangles inutiles.
+
+### Corrections
+- Les planches et les autres matières des constructions et de l'équipement ne clignotent plus sur certaines cartes graphiques.
+- Le contour de la bouche suit maintenant ses mouvements quand un personnage parle.
+
+### Mise à jour
+- **Depuis la 0.6.1, la 0.6.2 ou la 0.6.3 :** le jeu vous proposera la mise à jour au lancement.
+- **Depuis la 0.6.0 :** téléchargez l'installeur ci-dessous, une dernière fois.
+- **À plusieurs :** prenez tous la même version.
+
 ## 0.6.3 Alpha
 
 Une petite version pour prendre la température du jeu, et surtout celle de votre carte graphique.
